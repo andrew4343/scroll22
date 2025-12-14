@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Endless Scrolling Ticker</title>
+<style>
+  body {
+    background-color: transparent; /* transparent overlay */
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+  }
+
+  .scrolling-container {
+    position: absolute;
+    width: 200%; /* double width for seamless scroll */
+    white-space: nowrap;
+    font-size: 1.8em;
+    color: #ff0000;
+    animation: scroll 60s linear infinite;
+  }
+
+  /* Glow effect */
+  .scrolling-container span {
+    text-shadow: 0 0 5px #fff, 0 0 10px #ff0, 0 0 15px #f0f, 0 0 20px #0ff;
+    margin-right: 100px; /* space between repeated messages */
+    display: inline-block;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); } /* move half container width */
+  }
+</style>
+</head>
+<body>
+
+<div class="scrolling-container">
+  <!-- First loop of messages -->
+  <span>🎄🎉🛷 You are watching Live on VibesOfTheVillagesFlorida! Brownwood Paddock Square, The Villages, Florida 🎁✨</span>
+  <span>🎶❄️🎅 This is Scooter's Christmas Pajama Bash from 4-9pm! 🎁🍪🎶</span>
+  <span>🎯🎲🎉 Family fun, Games, Photo Booth, Caroling & Prizes! 📸✨🎊</span>
+  <span>🎁🍪🎶 Cookies, Hot Cocoa, Dancing & Holiday Cheer! 🎄🎶✨</span>
+  <span>🎅🎄 Santa Sightings, Sing-Alongs & Best PJs 🛌😂🎶</span>
+  <span>🎊✨ Celebrate the Season with Us in The Villages, Florida! 🎉🎄🛷</span>
+  <span>➡️ Follow VibesOfTheVillagesFlorida on YouTube for more fun! 🎉📺✨</span>
+
+  <!-- Repeat for seamless scrolling -->
+  <span>🎄🎉🛷 You are watching Live on VibesOfTheVillagesFlorida! Brownwood Paddock Square, The Villages, Florida 🎁✨</span>
+  <span>🎶❄️🎅 This is Scooter's Christmas Pajama Bash from 4-9pm! 🎁🍪🎶</span>
+  <span>🎯🎲🎉 Family fun, Games, Photo Booth, Caroling & Prizes! 📸✨🎊</span>
+  <span>🎁🍪🎶 Cookies, Hot Cocoa, Dancing & Holiday Cheer! 🎄🎶✨</span>
+  <span>🎅🎄 Santa Sightings, Sing-Alongs & Best PJs 🛌😂🎶</span>
+  <span>🎊✨ Celebrate the Season with Us in The Villages, Florida! 🎉🎄🛷</span>
+  <span>➡️ Follow VibesOfTheVillagesFlorida on YouTube for more fun! 🎉📺✨</span>
+</div>
+
+</body>
+</html>
